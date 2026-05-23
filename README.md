@@ -1,4 +1,4 @@
-# AI Resume Matcher
+# SmartHire AI
 
 This project is an AI-powered resume shortlisting tool that evaluates how well a resume matches a given job description. It calculates a match score and provides feedback on skills and improvements needed for better ATS compatibility.
 
@@ -9,6 +9,10 @@ This project is an AI-powered resume shortlisting tool that evaluates how well a
 - **Text Extraction**: Uses PyMuPDF to extract text from PDFs.
 - **Modern UI**: Built with React and Vite for a fast, responsive user interface.
 
+## Developed By
+ Prashant Deshwal
+ 
+
 ## Tech Stack
 - **Backend**: FastAPI, PyMuPDF, Google Generative AI (Gemini API)
 - **Frontend**: React, Vite
@@ -16,7 +20,7 @@ This project is an AI-powered resume shortlisting tool that evaluates how well a
 
 ## Project Structure
 ```
-ai-resume-matcher/
+SmartHire AI/
 │── backend/
 │   ├── main.py           # FastAPI server
 │   ├── requirements.txt  # Python dependencies
